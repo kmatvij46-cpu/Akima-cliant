@@ -1,0 +1,20 @@
+{
+  "schemaVersion": 1,
+  "id": "akimaclient",
+  "version": "${version}",
+  "name": "Akima Client",
+  "description": "Клієнтський мод Akima Client для Minecraft 1.21.11",
+  "authors": ["Akima"],
+  "environment": "client",
+  "entrypoints": {
+    "client": [
+      "com.akimaclient.AkimaClient"
+    ]
+  },
+  "depends": {
+    "fabricloader": ">=0.18.0",
+    "minecraft": "~1.21.11",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
